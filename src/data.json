@@ -1,0 +1,94 @@
+{
+  "places": [
+    {
+      "id": 1,
+      "name": "Santorini",
+      "slug": "santorini",
+      "country": "Grécko",
+      "image": "santorini.jpg",
+      "category": "pláž",
+      "description": "Sopečný ostrov s bielymi domčekmi, modrými kupolami a nezabudnuteľnými západmi slnka nad Egejským morom."
+    },
+    {
+      "id": 2,
+      "name": "Praha",
+      "slug": "prague",
+      "country": "Česko",
+      "image": "prague.jpg",
+      "category": "mesto",
+      "description": "Mesto stoviek veží s Karlovým mostom, Pražským hradom a útulnými uličkami starého mesta."
+    },
+    {
+      "id": 3,
+      "name": "Lofoty",
+      "slug": "lofoten",
+      "country": "Nórsko",
+      "image": "lofoten.jpg",
+      "category": "príroda",
+      "description": "Súostrovie za polárnym kruhom s ostrými vrchmi, rybárskymi dedinkami a polárnou žiarou v zime."
+    },
+    {
+      "id": 4,
+      "name": "Dolomity",
+      "slug": "dolomites",
+      "country": "Taliansko",
+      "image": "dolomites.jpg",
+      "category": "hory",
+      "description": "Majestátne vápencové štíty vhodné na turistiku v lete aj lyžovanie v zime."
+    },
+    {
+      "id": 5,
+      "name": "Lisabon",
+      "slug": "lisbon",
+      "country": "Portugalsko",
+      "image": "lisbon.jpg",
+      "category": "mesto",
+      "description": "Mesto na siedmich kopcoch so žltými električkami, farebnými dlaždicami a výbornými pastel de nata."
+    },
+    {
+      "id": 6,
+      "name": "Plitvické jazerá",
+      "slug": "plitvice",
+      "country": "Chorvátsko",
+      "image": "plitvice.jpg",
+      "category": "príroda",
+      "description": "Terasovité tyrkysové jazerá prepojené vodopádmi, obklopené hustými lesmi."
+    },
+    {
+      "id": 7,
+      "name": "Island",
+      "slug": "iceland",
+      "country": "Island",
+      "image": "iceland.jpg",
+      "category": "príroda",
+      "description": "Krajina ľadovcov, sopiek, gejzírov a horúcich prameňov na hranici dvoch tektonických dosiek."
+    },
+    {
+      "id": 8,
+      "name": "Benátky",
+      "slug": "venice",
+      "country": "Taliansko",
+      "image": "venice.jpg",
+      "category": "história",
+      "description": "Mesto na vode bez áut, s kanálmi, gondolami a palácmi z čias slávnej Benátskej republiky."
+    },
+    {
+      "id": 9,
+      "name": "Vysoké Tatry",
+      "slug": "high-tatras",
+      "country": "Slovensko",
+      "image": "high-tatras.jpg",
+      "category": "hory",
+      "description": "Najvyššie pohorie Slovenska s plesami, štítmi a množstvom turistických chodníkov."
+    },
+    {
+      "id": 10,
+      "name": "Cinque Terre",
+      "slug": "cinque-terre",
+      "country": "Taliansko",
+      "image": "cinque-terre.jpg",
+      "category": "pláž",
+      "description": "Päť farebných dedín na strmom pobreží prepojených pešími chodníkmi a vlakom."
+    }
+  ]
+}

@@ -1,9 +1,15 @@
 <script setup>
-import TheWelcome from '../components/TheWelcome.vue'
+import dataPlaces from '../data.json'
+import PlaceCard from '../components/PlaceCard.vue'
+
+const places = dataPlaces.places
 </script>
 
 <template>
-  <main>
-    <TheWelcome />
-  </main>
+  <div>
+    <h1>Kam sa chceš vydať?</h1>
+    <div class="places">
+      <PlaceCard v-for="place in places" :key="place.id" :place="place" />
+    </div>
+  </div>
 </template>

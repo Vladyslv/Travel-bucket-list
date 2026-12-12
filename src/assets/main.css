@@ -1,35 +1,130 @@
-@import './base.css';
-
-#app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  font-weight: normal;
+* {
+  box-sizing: border-box;
 }
 
-a,
-.green {
+body {
+  margin: 0;
+  padding-top: 90px;
+  background: #f4f7f6;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2d3d;
+}
+
+a {
+  color: inherit;
   text-decoration: none;
-  color: hsla(160, 100%, 37%, 1);
-  transition: 0.4s;
-  padding: 3px;
 }
 
-@media (hover: hover) {
-  a:hover {
-    background-color: hsla(160, 100%, 37%, 0.2);
-  }
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
-@media (min-width: 1024px) {
-  body {
-    display: flex;
-    place-items: center;
-  }
+/* Navigácia */
+#nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 30px;
+  background: #12343b;
+  border-bottom: 4px solid #2d6a6a;
+}
 
-  #app {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: 0 2rem;
-  }
+#nav a {
+  color: white;
+  opacity: 0.75;
+  font-weight: bold;
+}
+
+#nav a:hover {
+  opacity: 1;
+}
+
+#nav a.router-link-active,
+#nav a.router-link-exact-active {
+  color: #48c9a9;
+  opacity: 1;
+}
+
+/* Zoznam miest */
+.places {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  display: block;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card__body {
+  padding: 12px;
+}
+
+.card__body h3 {
+  margin: 0 0 4px;
+}
+
+.card__country {
+  margin: 0;
+  color: #5b6b7b;
+  font-size: 0.9rem;
+}
+
+.card__tag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #d9efe9;
+  font-size: 0.8rem;
+}
+
+/* Detail miesta */
+.place-details {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.place-details img {
+  width: 450px;
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #12343b;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #2d6a6a;
 }
