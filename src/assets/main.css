@@ -128,3 +128,22 @@ a {
 .btn:hover {
   background: #2d6a6a;
 }
+
+.wish-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.wish-item a {
+  flex: 1;
+}
+
+.empty {
+  color: #5b6b7b;
+}

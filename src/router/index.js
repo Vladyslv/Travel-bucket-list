@@ -14,6 +14,11 @@ const router = createRouter({
       name: 'place',
       component: () => import('../views/PlaceView.vue'),
       props: true
+    },
+    {
+      path: '/my-list',
+      name: 'my-list',
+      component: () => import('../views/MyListView.vue')
     }
   ]
 })
