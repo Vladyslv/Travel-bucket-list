@@ -1,4 +1,6 @@
 <script setup>
+import StatusToggle from './StatusToggle.vue'
+
 const props = defineProps({
   item: {
     type: Object,
@@ -6,7 +8,7 @@ const props = defineProps({
   }
 })
 
-const emit = defineEmits(['remove'])
+const emit = defineEmits(['remove', 'toggle'])
 </script>
 
 <template>
@@ -15,6 +17,7 @@ const emit = defineEmits(['remove'])
       <strong>{{ item.name }}</strong>
     </RouterLink>
     <span>{{ item.country }}</span>
+    <StatusToggle :visited="item.visited" @toggle="emit('toggle')" />
     <button class="btn" @click="emit('remove')">Odstrániť</button>
   </div>
 </template>

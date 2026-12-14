@@ -147,3 +147,45 @@ a {
 .empty {
   color: #5b6b7b;
 }
+
+.search {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #aab7c4;
+  border-radius: 6px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border: 1px solid #12343b;
+  border-radius: 16px;
+  background: white;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #12343b;
+  color: white;
+}
+
+.status {
+  padding: 6px 12px;
+  border: 1px solid #aab7c4;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.status.visited {
+  background: #d9efe9;
+  border-color: #48c9a9;
+}

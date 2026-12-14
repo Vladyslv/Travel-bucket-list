@@ -19,6 +19,11 @@ const router = createRouter({
       path: '/my-list',
       name: 'my-list',
       component: () => import('../views/MyListView.vue')
+    },
+    {
+      path: '/:pathMatch(.*)*',
+      name: 'not-found',
+      component: () => import('../views/NotFoundView.vue')
     }
   ]
 })
