@@ -24,7 +24,7 @@ const imageUrl = computed(() => {
 
 <template>
   <div v-if="place">
-    <RouterLink to="/">← Späť na zoznam</RouterLink>
+    <RouterLink to="/catalog">← Späť na katalóg</RouterLink>
 
     <div class="place-details">
       <img :src="imageUrl" :alt="place.name" />

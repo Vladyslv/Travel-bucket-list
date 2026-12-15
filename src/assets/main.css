@@ -140,10 +140,6 @@ a {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 
-.wish-item a {
-  flex: 1;
-}
-
 .empty {
   color: #5b6b7b;
 }
@@ -188,4 +184,121 @@ a {
 .status.visited {
   background: #d9efe9;
   border-color: #48c9a9;
+}
+
+/* Domovská stránka */
+.hero {
+  padding: 30px 30px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  color: black;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 2.2rem;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 24px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: #48c9a9;
+  color: #12343b;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover {
+  background: #6fe0c3;
+}
+
+.section-title {
+  margin: 40px 0 20px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #48c9a9;
+  display: inline-block;
+}
+
+.center {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.step {
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.step h3 {
+  margin: 10px 0 6px;
+}
+
+.step p {
+  margin: 0;
+  color: #5b6b7b;
+}
+
+.step__number {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  background: #12343b;
+  color: white;
+  font-weight: bold;
+}
+
+.wish-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  margin-bottom: 10px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.wish-item__image {
+  display: block;
+  width: 150px;
+  height: 105px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.wish-item__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.wish-item__info strong {
+  font-size: 1.2rem;
+}
+
+.wish-item__info span {
+  color: #5b6b7b;
 }

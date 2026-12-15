@@ -6,7 +6,8 @@ const store = useListStore()
 
 <template>
   <nav id="nav">
-    <RouterLink to="/" active-class="no-active">Miesta</RouterLink>
+    <RouterLink to="/" active-class="no-active">Domov</RouterLink>
+    <RouterLink to="/catalog">Katalóg</RouterLink>
     <RouterLink to="/my-list">Môj zoznam ({{ store.count }})</RouterLink>
   </nav>
 </template>

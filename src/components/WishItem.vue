@@ -1,4 +1,5 @@
 <script setup>
+import { computed } from 'vue'
 import StatusToggle from './StatusToggle.vue'
 
 const props = defineProps({
@@ -9,14 +10,25 @@ const props = defineProps({
 })
 
 const emit = defineEmits(['remove', 'toggle'])
+
+const imageUrl = computed(() => {
+  return import.meta.env.BASE_URL + 'images/' + props.item.image
+})
 </script>
 
 <template>
   <div class="wish-item">
     <RouterLink :to="{ name: 'place', params: { slug: item.slug } }">
-      <strong>{{ item.name }}</strong>
+      <img class="wish-item__image" :src="imageUrl" :alt="item.name" />
     </RouterLink>
-    <span>{{ item.country }}</span>
+
+    <div class="wish-item__info">
+      <RouterLink :to="{ name: 'place', params: { slug: item.slug } }">
+        <strong>{{ item.name }}</strong>
+      </RouterLink>
+      <span>{{ item.country }}</span>
+    </div>
+
     <StatusToggle :visited="item.visited" @toggle="emit('toggle')" />
     <button class="btn" @click="emit('remove')">Odstrániť</button>
   </div>

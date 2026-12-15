@@ -1,41 +1,51 @@
 <script setup>
-import { ref, computed } from 'vue'
 import dataPlaces from '../data.json'
 import PlaceCard from '../components/PlaceCard.vue'
-import SearchBar from '../components/SearchBar.vue'
-import TagFilter from '../components/TagFilter.vue'
 
-const places = dataPlaces.places
-const categories = [...new Set(places.map((place) => place.category))]
+const featuredSlugs = ['santorini', 'prague', 'lofoten', 'high-tatras']
 
-const search = ref('')
-const selectedCategory = ref('')
-
-const filteredPlaces = computed(() => {
-  return places.filter((place) => {
-    const matchesName = place.name.toLowerCase().includes(search.value.toLowerCase())
-    const matchesCategory =
-      selectedCategory.value === '' || place.category === selectedCategory.value
-    return matchesName && matchesCategory
-  })
+const featuredPlaces = dataPlaces.places.filter((place) => {
+  return featuredSlugs.includes(place.slug)
 })
 </script>
 
 <template>
   <div>
-    <h1>Kam sa chceš vydať?</h1>
+    <section class="hero">
+      <h1>Zostav si zoznam vysnívaných ciest</h1>
+      <p>Objav zaujímavé miesta, pridaj ich do svojho zoznamu a označ tie, ktoré si už navštívil.</p>
+      <RouterLink to="/catalog" class="btn-primary">Preskúmať katalóg</RouterLink>
+    </section>
 
-    <SearchBar v-model="search" />
-    <TagFilter
-      :categories="categories"
-      :selected="selectedCategory"
-      @select="selectedCategory = $event"
-    />
+    <section>
+      <h2 class="section-title">Odporúčané miesta</h2>
+      <div class="places">
+        <PlaceCard v-for="place in featuredPlaces" :key="place.id" :place="place" />
+      </div>
+      <div class="center">
+        <RouterLink to="/catalog" class="btn-primary">Zobraziť všetky miesta →</RouterLink>
+      </div>
+    </section>
 
-    <p v-if="filteredPlaces.length === 0" class="empty">Nič sa nenašlo.</p>
-
-    <div class="places">
-      <PlaceCard v-for="place in filteredPlaces" :key="place.id" :place="place" />
-    </div>
+    <section>
+      <h2 class="section-title">Ako to funguje</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="step__number">1</span>
+          <h3>Vyber miesto</h3>
+          <p>Prezeraj katalóg, hľadaj podľa názvu alebo filtruj podľa kategórie.</p>
+        </div>
+        <div class="step">
+          <span class="step__number">2</span>
+          <h3>Pridaj do zoznamu</h3>
+          <p>Ulož si miesta, ktoré chceš vidieť. Zoznam sa uloží vo tvojom prehliadači.</p>
+        </div>
+        <div class="step">
+          <span class="step__number">3</span>
+          <h3>Označ ako navštívené</h3>
+          <p>Po výlete odškrtni miesto a sleduj, koľko cieľov si už splnil.</p>
+        </div>
+      </div>
+    </section>
   </div>
 </template>
